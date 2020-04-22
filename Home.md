@@ -1,7 +1,7 @@
 Welcome to the MeetingMaker wiki!
 
 *  Phase Proposal:
-** Phase 1 - single pump. single liquor. single stationary cup tray. no recipes. POC for dispersal.
+* * Phase 1 - single pump. single liquor. single stationary cup tray. no recipes. POC for dispersal.
 ### Phase 2 - add additional pumps.  add additional liquor containers. add built in screen. create coding for recipes.
 ### Phase 3 - add moving tray with multiple cup spaces. add logic for recipe sizes
 Phase 4 - mobile app - alexa and/or phone
